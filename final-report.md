@@ -3,11 +3,11 @@
 **Subject:** Historical occupant of 4917 St. Elmo Avenue, Bethesda, Maryland  
 **Reference year:** 2015  
 **Prepared:** December 4, 2026  
-**Assessment:** High confidence
+**Assessment:** High confidence in visible business identification
 
 ## Executive summary
 
-Franz Sebastian Salon occupied the retail storefront at 4917 St. Elmo Avenue in December 2015. Google Street View's December 2015 historical imagery directly displays the salon's storefront signage alongside the location identification for 4917 St. Elmo Avenue, Bethesda, Maryland. Additional historical captures from March 2012 and July 2017 show the same business at the same location, corroborating its presence before and after the reference date.
+Franz Sebastian Salon was visibly identified as the business operating at the retail storefront at 4917 St. Elmo Avenue in December 2015. Google Street View's December 2015 historical imagery directly displays the salon's storefront signage alongside the location identification for 4917 St. Elmo Avenue, Bethesda, Maryland. Additional historical captures from March 2012 and July 2017 show the same business at the same location, corroborating its presence before and after the reference date.
 
 The salon's official website also lists the address and states that it has been located in downtown Bethesda since 2007. A separate business-history listing reports a March 2007 opening and the same address. These sources provide additional historical context. Property and tax records mentioning Designer Workroom were reviewed but do not establish that it occupied the retail storefront in 2015.
 
@@ -18,7 +18,7 @@ The salon's official website also lists the address and states that it has been 
 3. Franz Sebastian Salon currently lists 4917 St. Elmo Avenue as its address.
 4. The salon states that it has been located in downtown Bethesda since 2007.
 5. Google Street View's March 2012 historical capture displays Franz Sebastian Salon signage at 4917 St. Elmo Avenue.
-6. Google Street View's December 2015 historical capture directly displays Franz Sebastian Salon signage at the identified address, establishing occupancy during the reference year.
+6. Google Street View's December 1, 2015 historical capture directly displays Franz Sebastian Salon signage at the identified address, establishing the business's visible presence at the storefront on that date.
 7. Google Street View's July 2017 capture displays the same business at the same location, providing later chronological corroboration.
 8. Additional Street View captures from June 2019, November 2021, and August 2025 show the salon at the location, supporting the longer-term occupancy timeline.
 9. A separate business-history listing reports a March 2007 opening and the same address. Indeed employee reviews dated April and November 2016 provide additional temporal support for the salon's Bethesda operation.
@@ -35,18 +35,20 @@ Property and tax records mentioning Designer Workroom are not treated as evidenc
 
 ## Conclusion
 
-The available evidence establishes **Franz Sebastian Salon** as the occupant of the retail storefront at 4917 St. Elmo Avenue in December 2015. The historical Street View capture provides direct visual confirmation, while captures from 2012 and 2017 and additional business-history sources provide corroboration. Confidence is **high** because the primary evidence directly identifies the business at the exact address during the reference year.
+The available evidence establishes with high confidence that Franz Sebastian Salon was visibly identified at the retail storefront at 4917 St. Elmo Avenue on December 1, 2015. The historical Street View capture provides direct visual confirmation, while captures from 2012 and 2017 and additional business-history sources provide corroboration.
+
+Confidence is high in the visible business identification at the exact address on the capture date. Legal tenancy, ownership, and the precise beginning of occupancy remain unverified.
 
 ## One-sentence answer
 
-The store was **Franz Sebastian Salon**, verified through Google Street View's December 2015 historical imagery, which displays the salon's storefront signage at 4917 St. Elmo Avenue in Bethesda, Maryland.
+The business visibly identified at 4917 St. Elmo Avenue in the December 1, 2015 Google Street View imagery was **Franz Sebastian Salon**, as confirmed by its storefront signage.
 
 ## Evidence preservation and remaining documentation
 
-- Preserve the December 2015 Street View screenshot as primary evidence.
-- Preserve the March 2012 and July 2017 screenshots as chronological corroboration.
-- Preserve additional historical captures from 2019, 2021, and 2025 if included in the evidence register.
-- Record the Google Street View location, capture dates, source URL, and date accessed.
-- Retain the Designer Workroom records and the disputed award claim as documented excluded leads.
+- December 1, 2015 Street View screenshot preserved as primary evidence.
+- March 2012 and July 2017 screenshots preserved as chronological corroboration.
+- Additional captures from June 2019, November 2021, and August 2025 documented in the evidence register; screenshots remain to be preserved.
+- Google Street View source URLs, capture dates, and access dates recorded in the evidence register.
+- Designer Workroom records and the unverified award claim retained as documented excluded leads.
 
-**Case status:** Concluded — historical retail occupant identified.
+**Case status:** Concluded — historical business identification supported by direct visual evidence. Legal tenancy and ownership remain unverified.

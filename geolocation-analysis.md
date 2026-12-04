@@ -10,7 +10,12 @@ The Ellis apartment property is identified at 4918 St. Elmo Avenue, Bethesda, Ma
 Franz Sebastian Salon's official website lists 4917 St. Elmo Avenue. A separate local business listing also associates the salon with that address.
 
 ## Visual assessment
-A salon storefront photograph in the Ferro Group commercial design portfolio displays the Franz Sebastian Salon sign above the entrance. The fascia appears dark blue/black in the available image. This is consistent with, but does not conclusively prove, the blue-awning clue: the image has no verified capture date, and the material may be a fascia/canopy rather than a fabric awning.
+
+Google Street View historical imagery dated December 1, 2015 directly displays Franz Sebastian Salon signage at 4917 St. Elmo Avenue. Additional captures from March 2012, July 2017, June 2019, November 2021, and August 2025 display the same business signage at the same location.
+
+A salon storefront photograph in the Ferro Group commercial design portfolio also displays the Franz Sebastian Salon sign above the entrance. The fascia appears dark blue/black in the available image. This is consistent with, but does not conclusively prove, the blue-awning clue: the photograph has no verified capture date or independently established exact address, and the material may be a fascia/canopy rather than a fabric awning.
+
+The historical Street View imagery establishes the business's visible identification at the candidate address. The precise match to the original blue-awning description remains unresolved.
 
 ## Findings
 - The Ellis address: supported.
@@ -20,8 +25,8 @@ A salon storefront photograph in the Ferro Group commercial design portfolio dis
 - 2015 occupant: addressed separately in `historical-occupancy-analysis.md`.
 
 ## Outstanding geolocation tasks
-1. Open Google Street View at 4917 St. Elmo Avenue.
-2. Inspect all available historical capture dates around 2015.
-3. Compare fixed architectural features (door/window layout, masonry, neighboring units) rather than relying only on sign color.
-4. Save screenshots with visible capture date and location context.
-5. Compare the Ferro Group portfolio photograph with historical street imagery using fixed architectural details, not color alone.
+
+1. Compare storefront geometry (door/window layout, masonry, neighboring units) across historical Street View captures.
+2. Compare the Ferro Group portfolio photograph with historical street imagery using fixed architectural details, not color alone.
+3. Preserve screenshots of the June 2019, November 2021, and August 2025 captures with visible dates and location context.
+4. Retain the distinction between identifying the business at 4917 and conclusively matching the original blue-awning clue.

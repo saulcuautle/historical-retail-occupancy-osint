@@ -22,14 +22,14 @@ A deed, tax assessment, or seller field may identify an owner or taxpayer. It do
 Prefer sources with distinct origins. Multiple directories copying one business description do not constitute multiple independent confirmations.
 
 ## 6. Assess competing hypotheses
-- H1: Franz Sebastian Salon occupied the unit in 2015.
-- H2: A different business occupied the unit in 2015.
-- H3: Available evidence cannot establish the 2015 occupant.
+- H1: Franz Sebastian Salon was visibly identified at the unit in December 2015.
+- H2: A different business was visibly identified at the unit in December 2015.
+- H3: Available evidence cannot establish the business identified at the unit on the reference date.
 
 ## 7. Report confidence
-- High: multiple independent, contemporaneous sources directly establish business and exact address.
-- Moderate: multiple sources support the attribution, but an important direct-evidence gap remains.
-- Low: evidence is sparse, indirect, or materially conflicting.
+- High: Direct, date-specific evidence identifies a business at the exact location, with additional corroboration where available. Clearly distinguish visible business identification from legally established tenancy or ownership.
+- Moderate: Multiple sources support the attribution, but direct evidence connecting the business to the exact location and reference date is incomplete.
+- Low: Evidence is sparse, indirect, unreliable, or materially conflicting.
 
 ## Collection standards
 For each item, preserve the URL, publisher, access date, publication/capture date, exact relevant excerpt or observation, and a screenshot where permitted. Keep original files unchanged and note any transformations.

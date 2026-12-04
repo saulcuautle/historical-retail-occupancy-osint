@@ -21,10 +21,11 @@ Publicly accessible business websites, historical business listings, public plan
 ## Preliminary target facts
 - The Ellis: 4918 St. Elmo Avenue, Bethesda, MD 20814.
 - Candidate retail property: 4917 St. Elmo Avenue, Bethesda, MD 20814.
-- Leading occupant hypothesis: Franz Sebastian Salon.
+- Supported 2015 business identification: Franz Sebastian Salon.
 - Historical year of interest: 2015.
 
 ## Status
-Historical Street View imagery dated December 1, 2015 directly shows Franz Sebastian Salon signage at 4917 St. Elmo Avenue, Bethesda, MD 20814. This provides direct visual evidence that the salon occupied the storefront during the reference year. Additional historical captures from March 2012 and July 2017 corroborate the salon's presence before and after 2015.
 
-The imagery establishes visible business signage at the property, but does not independently establish legal tenancy, ownership, or the precise date the business began operating at this address. The investigation therefore identifies Franz Sebastian Salon as the supported 2015 occupant, subject to those limitations.
+Historical Street View imagery dated December 1, 2015 directly shows Franz Sebastian Salon signage at 4917 St. Elmo Avenue, Bethesda, MD 20814. This provides direct visual evidence identifying the business at the storefront on the capture date. Additional historical captures from March 2012 and July 2017 corroborate the identification before and after the reference date. Further captures from June 2019, November 2021, and August 2025 document the business's signage at the same location in later years.
+
+The imagery establishes visible business identification at the property, but does not independently establish legal tenancy, ownership, or the precise date the business began operating at this address. The investigation therefore identifies Franz Sebastian Salon as the supported business at the storefront on December 1, 2015, subject to those limitations.

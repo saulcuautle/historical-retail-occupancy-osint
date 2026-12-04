@@ -8,7 +8,7 @@
 
 **Assessment:** High confidence in the visible business identification; legal tenancy and ownership are not established.
 
-Historical Google Street View imagery dated December 1, 2015 directly shows Franz Sebastian Salon signage at the property. Additional captures from March 2012 and July 2017 corroborate the business's presence before and after the reference year.
+Historical Google Street View imagery dated December 1, 2015 directly shows Franz Sebastian Salon signage at the property. Additional captures from March 2012 and July 2017 corroborate the business's presence before and after the reference date. Further captures from June 2019, November 2021, and August 2025 document the same storefront signage in later years.
 
 This independent OSINT case study demonstrates geolocation, historical research, source evaluation, evidence correlation, and analytical reporting. It is a portfolio exercise, not an employer-sponsored assessment or professional investigation.
 
@@ -48,10 +48,11 @@ A property/tax record naming Designer Workroom at 4917 St. Elmo Avenue is not pr
 - `source-assessment.md` — reliability and independence assessment
 - `final-report.md` — current analytical conclusion
 - `limitations-and-ethics.md` — constraints and responsible research practices
+- `screenshots/` — preserved historical Google Street View captures corresponding to evidence IDs E011–E013
 
 ## Remaining research priorities
 
-1. Preserve screenshots for the June 2019, November 2021, and August 2025 Street View captures.
+1. Preserve screenshots and document visual observations for the June 2019, November 2021, and August 2025 Street View captures; these are documented in the evidence register, but screenshots have not yet been preserved.
 2. Investigate whether independent contemporaneous records corroborate the salon's presence at the exact address in 2015.
 3. Compare storefront geometry, signage, and awning details with the original visual clue.
 4. Retain the distinction between visible business identification and legally established tenancy or ownership.
@@ -63,6 +64,7 @@ The complete source register, including access dates, observations, reliability 
 For direct access to the underlying sources, see [`evidence-links.md`](evidence-links.md).
 
 Key primary visual evidence:
+
 - [Google Street View — December 1, 2015](https://maps.app.goo.gl/75GNVmcSK21PmHVu9)
 - [Google Street View — March 2012](https://maps.app.goo.gl/i3mVUiteirYAFarPA)
 - [Google Street View — July 2017](https://maps.app.goo.gl/KvzFxQhhTNr7nMcu7)

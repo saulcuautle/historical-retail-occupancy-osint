@@ -6,6 +6,7 @@
 - Property/tax records may identify owners, taxpayers, or transaction parties rather than occupants.
 - Street-view imagery may be missing, misdated, or captured under lighting conditions that distort colors.
 - The blue-awning description has not yet been conclusively matched to the candidate property.
+- Historical Street View imagery establishes visible business signage at a location on a capture date, but does not independently establish legal tenancy, ownership, or the exact beginning or continuity of occupancy.
 
 ## Ethical handling
 - Use public business and property information only for this portfolio exercise.
