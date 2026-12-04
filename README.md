@@ -4,21 +4,25 @@
 
 ## Project status
 
-**Working hypothesis:** Franz Sebastian Salon was the business operating at 4917 St. Elmo Avenue, Bethesda, Maryland, in 2015.
+**Finding:** Franz Sebastian Salon is supported as the business visibly occupying 4917 St. Elmo Avenue, Bethesda, Maryland, in December 2015.
 
-**Assessment:** Moderate confidence; not yet conclusive.
+**Assessment:** High confidence in the visible business identification; legal tenancy and ownership are not established.
 
-This project investigates the historical occupant of a retail property near The Ellis apartments. It demonstrates geolocation, historical research, source evaluation, evidence correlation, and analytical reporting. It is an independent portfolio exercise, not an employer-sponsored assessment or professional investigation.
+Historical Google Street View imagery dated December 1, 2015 directly shows Franz Sebastian Salon signage at the property. Additional captures from March 2012 and July 2017 corroborate the business's presence before and after the reference year.
+
+This independent OSINT case study demonstrates geolocation, historical research, source evaluation, evidence correlation, and analytical reporting. It is a portfolio exercise, not an employer-sponsored assessment or professional investigation.
 
 ## Research question
 
 What business occupied the retail space at 4917 St. Elmo Avenue, Bethesda, Maryland, in 2015, and what public-source evidence supports that attribution?
 
-## Preliminary finding
+## Finding
 
-Franz Sebastian Salon is the leading candidate. Its official website identifies 4917 St. Elmo Avenue as its address and states that it has been located in downtown Bethesda since 2007. A separate business-history listing gives a March 2007 opening date and the same address. A Nextdoor profile references a 2015 Bethesda Magazine Best Hair Salon award, while an Indeed employee review dated April 4, 2016 identifies work at the salon in Bethesda.
+Franz Sebastian Salon is directly identified in historical Google Street View imagery at 4917 St. Elmo Avenue on December 1, 2015. The storefront signage visibly reads FRANZ SEBASTIAN SALON.
 
-The evidence supports the hypothesis, but an independently dated 2015 record explicitly pairing the salon name with 4917 St. Elmo Avenue has not yet been located. The blue-awning visual clue also requires direct historical-image verification.
+Additional historical captures from March 2012 and July 2017 corroborate the salon's presence before and after the reference date. Further captures from June 2019, November 2021, and August 2025 provide additional longitudinal context.
+
+The dated 2015 imagery provides direct visual evidence of the business's presence at the property during the reference year. However, imagery establishes visible signage and location, not legal tenancy, ownership, or the exact beginning of occupancy.
 
 ## Key distinction
 
@@ -38,30 +42,29 @@ A property/tax record naming Designer Workroom at 4917 St. Elmo Avenue is not pr
 - `case-overview.md` — scope and research question
 - `methodology.md` — repeatable investigative workflow
 - `evidence-register.csv` — source-level evidence log
+- `evidence-links.md` — clickable links to all 16 documented sources, including historical Street View captures
 - `geolocation-analysis.md` — target and candidate property identification
 - `historical-occupancy-analysis.md` — hypothesis testing
 - `source-assessment.md` — reliability and independence assessment
 - `final-report.md` — current analytical conclusion
 - `limitations-and-ethics.md` — constraints and responsible research practices
 
-## Next research priorities
+## Remaining research priorities
 
-1. Obtain a dated 2015 source showing Franz Sebastian Salon at 4917 St. Elmo Avenue.
-2. Locate and preserve historical street-level imagery of 4917 St. Elmo Avenue from or near 2015.
-3. Compare storefront geometry, signage, and awning details with the present-day storefront.
-4. Seek an independent contemporaneous directory, advertisement, business filing, or archived page that connects the salon to the exact address.
-5. Reassess confidence only after the evidence gap is closed.
+1. Preserve screenshots for the June 2019, November 2021, and August 2025 Street View captures.
+2. Investigate whether independent contemporaneous records corroborate the salon's presence at the exact address in 2015.
+3. Compare storefront geometry, signage, and awning details with the original visual clue.
+4. Retain the distinction between visible business identification and legally established tenancy or ownership.
 
 ## Sources
 
-- [Franz Sebastian Salon — official website](https://franzsebastiansalon.com/)
-- [SalonDiscover — Franz Sebastian Salon listing (published March 13, 2023)](https://salondiscover.com/franz-sebastian-salon-20814/)
-- [Nextdoor — Franz Sebastian Salon business profile (award claim treated as unverified)](https://nextdoor.com/pages/franz-sebastian-salon-bethesda-md/)
-- [Indeed — employee reviews with 2016 dates](https://www.indeed.com/cmp/Franz-Sebastian-Salon/reviews)
-- [Ferro Group — salon design portfolio and storefront photograph](https://www.ferrogroup.com/gallery)
-- [Bethesda Magazine — November/December 2015 issue search result](https://static1.squarespace.com/static/59a830b0197aea4355f27d30/t/59c1b4481f318d7984d07cb1/1507299539783/2%2BBring%2Bin%2Bthe%2BParenting%2BExperts%2BBethesda%2BNov-Dec%2B2015.pdf#page=8)
-- [Indeed — Franz Sebastian Salon employee reviews](https://www.indeed.com/cmp/Franz-Sebastian-Salon/reviews)
-- [City-Data — St. Elmo Avenue property information](https://www.city-data.com/montgomery-county/S/St-Elmo-Avenue-2.html)
-- [Montgomery County Planning — St. Elmo Apartments preliminary plan](https://www.mcatlas.org/Development_Info/Default.aspx?apno=120150200)
+The complete source register, including access dates, observations, reliability assessments, independence assessments, and limitations, is maintained in [`evidence-register.csv`](evidence-register.csv).
+
+For direct access to the underlying sources, see [`evidence-links.md`](evidence-links.md).
+
+Key primary visual evidence:
+- [Google Street View — December 1, 2015](https://maps.app.goo.gl/75GNVmcSK21PmHVu9)
+- [Google Street View — March 2012](https://maps.app.goo.gl/i3mVUiteirYAFarPA)
+- [Google Street View — July 2017](https://maps.app.goo.gl/KvzFxQhhTNr7nMcu7)
 
 *Research snapshot prepared December 4, 2026. Online records can change; retain dated screenshots and access dates when conducting further research.*
